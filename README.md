@@ -1,6 +1,6 @@
 # Vision-Based Fishing Net Mesh Defect Detection System
 
-An AI-powered fish net mesh inspection system that combines computer vision and IoT to identify mesh defects, trigger audio alerts, and provide remote monitoring.
+An AI-powered fishing net mesh inspection system that combines computer vision and IoT to identify mesh defects, trigger audio alerts, and provide remote monitoring.
 
 ## Project Overview
 
@@ -30,6 +30,8 @@ The system focuses on identifying the following fish net mesh defects:
 ## System Architecture
 
 The system follows an integrated computer vision and IoT workflow.
+
+![System Architecture](./diagrams/system-architecture.png)
 
 ```mermaid
 flowchart TD
@@ -77,6 +79,16 @@ flowchart TD
 | Bluetooth Speaker | Audio alert |
 | Breadboard | Hardware prototyping |
 
+## Project Implementation
+
+### Hardware Setup
+
+![Hardware Setup](./images/hardware-setup.webp)
+
+### Live Detection Demonstration
+
+![Live Detection Demonstration](./images/live-detection-demo.webp)
+
 ## Expected System Outputs
 
 ### Normal Mesh
@@ -97,7 +109,7 @@ flowchart TD
 
 The following video demonstrates the project setup and working process.
 
-[Watch Project Demonstration](./WhatsApp%20Video%202026-03-18%20at%2009.27.53.mp4)
+[Watch Project Demonstration](./demo/project-demonstration.mp4)
 
 ## Repository Structure
 
@@ -105,51 +117,42 @@ The following video demonstrates the project setup and working process.
 Vision_Based-Fishing-Net-Mesh-Defect-Detection-System/
 │
 ├── README.md
+│
+├── Presentation/
+│   ├── README.md
+│   └── project-presentation.pptx
+│
+├── demo/
+│   ├── README.md
+│   └── project-demonstration.mp4
+│
 ├── docs/
+│   ├── README.md
 │   ├── project-overview.md
 │   ├── methodology.md
 │   └── system-architecture.md
 │
-├── presentation/
-│   └── project-presentation.pptx
-│
-├── demo/
-│   └── demo-video.mp4
-│
 ├── images/
-│   ├── hardware-setup.png
-│   ├── normal-mesh.png
-│   ├── defect-detected.png
-│   └── iot-dashboard.png
+│   └── README.md
 │
-├── diagrams/
-│   ├── system-architecture.png
-│   └── workflow.png
-│
-└── src/
-    └── (Source code to be added)
+└── diagrams/
+    ├── README.md
+    └── system-architecture.png
 ```
 
-*Note: This is the planned repository structure. Some folders and files are not yet available.*
+## My Contribution
 
-## Project Status
+**Malathi Sreekumar**
 
-The project demonstration is available in this repository. Source code, model details, dataset information, and detailed implementation instructions will be added when the corresponding project materials become available.
+Contributed to the development and implementation of the project as part of the project team.
 
-## Team
-
-**Repository Maintainer**
-
-- Malathi Sreekumar – Project documentation and repository maintenance.
-
-**Project Teammates**
+## Project Team
 
 - Prajin I
+- Malathi S
 - Nivesh M S
 
-**Project Mentor**
-
-Dr. Y. P. Arul Teen  
+**Project Mentor:** Dr. Y. P. Arul Teen  
 Assistant Professor, Department of Electronics and Communication Engineering.
 
 ## References
