@@ -79,16 +79,6 @@ flowchart TD
 | Bluetooth Speaker | Audio alert |
 | Breadboard | Hardware prototyping |
 
-## Project Implementation
-
-### Hardware Setup
-
-![Hardware Setup](./images/hardware-setup.webp)
-
-### Live Detection Demonstration
-
-![Live Detection Demonstration](./images/live-detection-demo.webp)
-
 ## Expected System Outputs
 
 ### Normal Mesh
@@ -105,11 +95,6 @@ flowchart TD
 - The Bluetooth speaker activates an audio alert.
 - The Blynk dashboard displays the defect status.
 
-## Project Demonstration
-
-The following video demonstrates the project setup and working process.
-
-[Watch Project Demonstration](./demo/project-demonstration.mp4)
 
 ## Repository Structure
 
